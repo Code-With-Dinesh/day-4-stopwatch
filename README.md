@@ -1,2 +1,16 @@
-# day-4-stopwatch
-A professional stopwatch web application built using HTML, CSS, and JavaScript featuring start, pause, and reset functionality with a modern animated UI.
+# ⏱️ Stopwatch App
+
+A professional stopwatch built using HTML, CSS, and JavaScript.
+
+## 🚀 Features
+
+- Start, Pause, Reset functionality
+- Clean modern UI
+- Animated background
+- Real-time timer
+
+## 🛠️ Tech Used
+
+- HTML
+- CSS
+- JavaScript
